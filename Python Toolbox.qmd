@@ -1,0 +1,50 @@
+---
+title: "Python Toolbox"
+format: html
+editor: visual
+knitr:
+  opts_knit:
+    root.dir: '/Users/juanaguirre/Desktop/1. Data Science Study/0. Portfolio/Data Camp.'
+---
+
+## Python Toolbox
+
+```{r}
+
+library(reticulate)
+library(readr)
+
+# Install packages if not already installed
+required_python_packages <- c("pandas", "matplotlib", "seaborn", "plotly",
+                              "numpy", "scipy", "statsmodels", "scikit-learn")
+
+# This installs missing packages in the active Python environment
+py_install(required_python_packages, pip = TRUE)
+
+# Verify Python packages are available (optional)
+lapply(required_python_packages, py_module_available)
+
+
+getwd() #get working directory
+#setwd("/Users/juanaguirre/Desktop/1. Data Science Study/0. Sandbox/Practice/Portfolio")
+#getwd()
+getRversion()
+```
+
+```{python}
+
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+import os
+
+# Get current working directory
+cwd = os.getcwd()
+
+print("Current Working Directory:", cwd)
+```
+
+```{python}
+print("hello world")
+```
